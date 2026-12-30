@@ -61,7 +61,7 @@ export const data: PortfolioData = {
   profile: {
     name: "Hoang Nguyen",
     title: "Full-Stack Engineer",
-    tagline: "Building robust web applications end to end.",
+    tagline: "Software, end to end.",
     location: "Hanoi, Vietnam",
     email: "hoang20161678@gmail.com",
     phone: "+84-814-462-181",
@@ -73,14 +73,15 @@ export const data: PortfolioData = {
     }
   },
   about: [
-    "I'm a full-stack engineer with 4 years of experience building products that solve real problems. I work across the entire stack — from crafting thoughtful UIs to designing database schemas and APIs that scale.",
-    "I value simplicity, performance, and maintainability. Good software is boring: it does its job reliably and gets out of the way. I aim for code that the next engineer can pick up without a decoder ring. That being said, tinkering with bleeding edge tech is my hobby.",
-    "Off the keyboard, I'm usually lost in a book or a film, or spending time with my family."
+    "Full-stack engineer. Four years shipping web products from interface to infrastructure.",
+    "I keep systems simple, interfaces fast, and code easy to read. I build. I ship. I move on.",
+    "Off the keyboard: books, films, family."
   ],
   skills: [
     { name: "TypeScript", category: "Languages" },
     { name: "JavaScript", category: "Languages" },
     { name: "Python", category: "Languages" },
+    { name: "Go", category: "Languages" },
     { name: "C#", category: "Languages" },
     { name: "SQL", category: "Languages" },
     { name: "React", category: "Frontend" },
