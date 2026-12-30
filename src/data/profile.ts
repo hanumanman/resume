@@ -74,8 +74,8 @@ export const data: PortfolioData = {
   },
   about: [
     "Full-stack engineer. Four years shipping web products from interface to infrastructure.",
-    "I keep systems simple, interfaces fast, and code easy to read. I build. I ship. I move on.",
-    "Off the keyboard: books, films, family."
+    "I keep systems simple, interfaces fast, and code easy to read.",
+    "When I'm not at the keyboard, I'm usually reading, watching a film, or spending time with my family."
   ],
   skills: [
     { name: "TypeScript", category: "Languages" },
