@@ -12,13 +12,15 @@ function App() {
   return (
     <>
       <div className="no-print">
-        <HeroSection profile={data.profile} />
-        <AboutSection paragraphs={data.about} />
-        <SkillsSection skills={data.skills} />
-        <ExperienceSection experience={data.experience} />
-        <EducationSection education={data.education} />
-        <CertificatesSection certificates={data.certificates} />
-        {/* <ProjectsSection projects={data.projects} /> */}
+        <main>
+          <HeroSection profile={data.profile} />
+          <AboutSection paragraphs={data.about} />
+          <SkillsSection skills={data.skills} />
+          <ExperienceSection experience={data.experience} />
+          <EducationSection education={data.education} />
+          <CertificatesSection certificates={data.certificates} />
+          {/* <ProjectsSection projects={data.projects} /> */}
+        </main>
         <Footer profile={data.profile} />
       </div>
       <ResumePrint data={data} />

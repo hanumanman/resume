@@ -95,6 +95,7 @@ export const data: PortfolioData = {
     { name: "Redis", category: "Backend" },
     { name: "Docker", category: "Infrastructure" },
     { name: "Azure", category: "Infrastructure" },
+    { name: "AWS", category: "Infrastructure" },
     { name: "GCP", category: "Infrastructure" },
     { name: "CI/CD", category: "Infrastructure" },
     { name: "LangChain", category: "AI/Agents" },
