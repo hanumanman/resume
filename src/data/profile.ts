@@ -109,7 +109,7 @@ export const data: PortfolioData = {
     {
       company: "JVB Vietnam",
       role: "Full-Stack Engineer",
-      period: "2025 - Present",
+      period: "2025 - 2026",
       description:
         "Full-stack engineer building AI-powered products end to end, while also serving as tech lead and PM for a 4-6 person team from client requirements to production delivery.",
       responsibility: [
