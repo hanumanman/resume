@@ -93,13 +93,21 @@ async function main(): Promise<void> {
       await page.goto(URL, { waitUntil: "networkidle0" })
       await page.evaluate("document.fonts.ready")
       await injectPrintFonts(page)
-      const pdf = await page.pdf({
+      const rawPdf = await page.pdf({
         preferCSSPageSize: true,
         printBackground: true,
         displayHeaderFooter: false,
         margin: { top: "0", right: "0", bottom: "0", left: "0" },
         tagged: true
       })
+      // Normalize creation/modification timestamps so identical profile
+      // data always produces byte-identical PDFs (enables CI drift checks).
+      const pdf = Buffer.from(
+        Buffer.from(rawPdf)
+          .toString("latin1")
+          .replace(/D:\d{14}\+00'00'/g, "D:20260101000000+00'00'"),
+        "latin1"
+      )
 
       for (const output of OUTPUTS) {
         await mkdir(path.dirname(output), { recursive: true })

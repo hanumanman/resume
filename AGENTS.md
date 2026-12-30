@@ -52,7 +52,10 @@ public/
 
 `bun run build` also runs `scripts/generate-pdf.ts`, which prints the
 `ResumePrint` component to `public/` + `dist/`. Vercel skips generation
-(`VERCEL=1`) and serves the committed PDF.
+(`VERCEL=1`) and serves the committed PDF. A GitHub Actions workflow
+(`.github/workflows/sync-resume-pdf.yml`) rebuilds the PDF on every push
+to `master` and commits it when `src/data/profile.ts` changed, so the
+site and the downloadable PDF always match.
 
 TopCV's uploader checks the rendered look, not the bytes: text layer,
 tag tree, and metadata were all ruled out by controlled uploads. What
